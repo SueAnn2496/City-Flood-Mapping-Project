@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "ok": true,
-  "fetchedAt": "2026-12-25T20:16:41.125377+00:00",
+  "fetchedAt": "2026-12-26T00:15:49.051909+00:00",
   "sourceUrl": "https://publicinfobanjir.water.gov.my/wp-content/themes/shapely/agency/searchresultrainfall.php?state=SEL&district=ALL&station=ALL&loginStatus=0&language=en",
   "stations": [
     {
       "id": "0232371RF",
       "name": "SMK SS 17 (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
@@ -29,7 +29,7 @@
       "id": "0231651RF",
       "name": "Ayer Hitam Puchong (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
@@ -50,28 +50,28 @@
       "id": "0000000RF",
       "name": "SG. DAMANSARA di KG MELAYU KEBUN BUNGA (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "0220191RF",
       "name": "Pekan Meru (F2)",
       "district": "Klang",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T06:30:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Sungai Klang di LDP (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "USJ 1 (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
@@ -85,50 +85,50 @@
       "id": "",
       "name": "Rem KTM Sungai Buloh  (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Kg.Melayu Subang (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Kg. Gandhi (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Jalan 222 (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Paya Jaras (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "0231151RF",
       "name": "Bandar Klang (F2)",
       "district": "Klang",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "3014095",
       "name": "Kg. Delek (F2)",
       "district": "Klang",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
-      "oneHourMm": 0.5
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
+      "oneHourMm": 0.0
     },
     {
       "id": "",
@@ -141,21 +141,21 @@
       "id": "0232581RF",
       "name": "Sg. Rasau AJ (F2)",
       "district": "Klang",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
-      "oneHourMm": 0.5
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
+      "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Pandamar (F2)",
       "district": "Klang",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Bukit Jelutong (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
@@ -176,14 +176,14 @@
       "id": "",
       "name": "Bukit Lancong FAZ (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
       "id": "",
       "name": "Taman Sri Manja (F2)",
       "district": "Petaling",
-      "lastUpdated": "2026-12-26T04:00:00+08:00",
+      "lastUpdated": "2026-12-26T08:00:00+08:00",
       "oneHourMm": 0.0
     },
     {
